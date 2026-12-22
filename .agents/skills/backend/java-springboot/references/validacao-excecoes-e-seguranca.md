@@ -108,7 +108,7 @@ Um controller pode devolver `ResponseEntity.of(Optional)`. Um `Optional` vazio p
 
 ## 3. Segurança na implementação de endpoints
 
-A configuração de autenticação, a integração com Keycloak e a conversão de tokens pertencem à futura Skill `spring-security-keycloak`, conforme os limites descritos no [SKILL.md](../SKILL.md#limites-com-outras-skills).
+A configuração de autenticação, a integração com Keycloak e a conversão de tokens pertencem à Skill [spring-security-keycloak](../../spring-security-keycloak/SKILL.md), conforme os limites descritos no [SKILL.md](../SKILL.md#limites-com-outras-skills).
 
 Aplicações podem atuar como resource server OAuth2 com JWT do Keycloak, sessão stateless e segurança de método habilitada. Outras podem autenticar clientes por usuário e senha em headers, JWT interno ou certificado. Siga o mecanismo da aplicação alterada.
 

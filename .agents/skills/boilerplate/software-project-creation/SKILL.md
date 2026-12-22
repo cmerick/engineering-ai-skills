@@ -89,10 +89,10 @@ Exemplos de encaminhamento, quando a Skill correspondente estiver disponível:
 | Backend com Java e Spring Boot | [Skill de Java e Spring Boot](../../backend/java-springboot/SKILL.md) |
 | Frontend com React e TypeScript | [Skill de React e TypeScript](../../frontend/react-typescript/SKILL.md) |
 | Aplicação mobile com React Native | [Skill de React Native e Expo](../../frontend/react-native-expo/SKILL.md) |
-| Backend em JavaScript ou TypeScript com Node.js | Skill de Node.js |
-| Modelagem e persistência com PostgreSQL | Skill de PostgreSQL |
-| Migrations com Liquibase | Skill de Liquibase |
-| Segurança e autenticação com Keycloak | Skills específicas de segurança |
+| Backend em JavaScript ou TypeScript com Node.js | [Skill de Node.js e TypeScript](../../backend/nodejs-typescript/SKILL.md) |
+| Modelagem e persistência com PostgreSQL | [Skill de PostgreSQL](../../database/postgresql/SKILL.md) |
+| Migrations com Liquibase | [Skill de Liquibase](../../database/liquibase/SKILL.md) |
+| Segurança e autenticação com Keycloak | [Skill de Spring Security e Keycloak](../../backend/spring-security-keycloak/SKILL.md) |
 
 Esses exemplos indicam possíveis encaminhamentos e não representam uma lista obrigatória de tecnologias.
 

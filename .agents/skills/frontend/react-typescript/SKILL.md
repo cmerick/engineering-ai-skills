@@ -144,7 +144,7 @@ O corpo de erro da API pode conter `message` e `timestamp`, e erros de validaç�
 
 Abordagem a evitar: condição de tratamento de erro no cliente que aceita qualquer status por combinação incorreta de comparações. Verifique se a condição distingue corretamente sucesso e falha.
 
-O estado remoto obtido de uma API, incluindo cache e atualização após alterações, pertence à Skill de TanStack Query quando a aplicação usa essa biblioteca. Consulte o [catálogo de Skills](../../README.md) para verificar se o conteúdo dela está elaborado.
+O estado remoto obtido de uma API, incluindo cache e atualização após alterações, pertence à Skill [TanStack Query](../tanstack-query/SKILL.md) quando a aplicação usa essa biblioteca.
 
 ## Estado de interface
 
@@ -176,7 +176,7 @@ Abordagem a evitar: componente de rota privada que renderiza o conteúdo antes d
 
 Padrão recomendado: enquanto a verificação estiver em andamento, exiba o estado de carregamento adotado pela aplicação. Quando o acesso for negado, siga o redirecionamento ou a página de acesso negado já usados.
 
-A configuração do provedor de identidade pertence à Skill de segurança correspondente, quando o conteúdo dela estiver elaborado.
+A configuração do provedor de identidade pertence à Skill [Spring Security e Keycloak](../../backend/spring-security-keycloak/SKILL.md).
 
 ## Formulários e validação
 
@@ -189,7 +189,7 @@ Obrigatório:
 
 ## Estilos
 
-Os estilos com Tailwind CSS pertencem à Skill correspondente. Em aplicações que usam outra solução de estilos, siga a solução e as convenções existentes. Consulte o [catálogo de Skills](../../README.md) para verificar a disponibilidade da Skill de Tailwind CSS.
+Os estilos com Tailwind CSS pertencem à Skill [Tailwind CSS](../tailwind-css/SKILL.md). Em aplicações que usam outra solução de estilos, siga a solução e as convenções existentes.
 
 ## Diretrizes
 
@@ -269,11 +269,11 @@ type EstadoConsulta<T> =
 | Necessidade | Skill |
 | --- | --- |
 | Formulários com React Hook Form e validação com Zod | [react-hook-form-zod](../react-hook-form-zod/SKILL.md) |
-| Estado remoto, cache e atualização de consultas | `tanstack-query` |
-| Estilos com Tailwind CSS | `tailwind-css` |
+| Estado remoto, cache e atualização de consultas | [tanstack-query](../tanstack-query/SKILL.md) |
+| Estilos com Tailwind CSS | [tailwind-css](../tailwind-css/SKILL.md) |
 | Aplicações mobile com React Native e Expo | [react-native-expo](../react-native-expo/SKILL.md) |
-| Desenho de contratos de APIs REST | `rest-api-design` |
-| Estratégia geral de testes | `testing` |
+| Desenho de contratos de APIs REST | [rest-api-design](../../backend/rest-api-design/SKILL.md) |
+| Estratégia geral de testes | [testing](../../engineering/testing/SKILL.md) |
 
 Consulte o [catálogo de Skills](../../README.md) para verificar quais dessas Skills têm conteúdo elaborado. Enquanto uma Skill especializada estiver pendente, siga as convenções da aplicação e a documentação oficial da biblioteca utilizada, sem duplicar nesta Skill o conteúdo reservado a ela.
 

@@ -4,7 +4,7 @@ Referência da Skill [java-springboot](../SKILL.md).
 
 Os tipos de teste listados são padrões observados. Siga o tipo de teste usado pelo módulo alterado.
 
-A estratégia geral de testes pertence à futura Skill `testing`. Esta referência registra práticas de teste para backends Java.
+A estratégia geral de testes pertence à Skill [Testes](../../../engineering/testing/SKILL.md). Esta referência registra práticas de teste para backends Java.
 
 ## 1. Cobertura observada
 

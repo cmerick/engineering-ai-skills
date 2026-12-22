@@ -174,7 +174,7 @@ Padrão recomendado:
 - Trate ausência de conexão e falhas de rede com mensagem ao usuário e possibilidade de nova tentativa, seguindo o comportamento adotado pelo aplicativo.
 - Considere o comportamento do aplicativo ao voltar do segundo plano quando a tela depender de dados atualizados ou de sessão válida.
 
-Os formulários com React Hook Form e Zod pertencem à Skill [React Hook Form e Zod](../react-hook-form-zod/SKILL.md). O estado remoto com TanStack Query pertence à Skill correspondente. Consulte o [catálogo de Skills](../../README.md) para verificar se o conteúdo dela está elaborado.
+Os formulários com React Hook Form e Zod pertencem à Skill [React Hook Form e Zod](../react-hook-form-zod/SKILL.md). O estado remoto com TanStack Query pertence à Skill [TanStack Query](../tanstack-query/SKILL.md).
 
 ## Diretrizes
 
@@ -255,10 +255,10 @@ Use esse mecanismo quando o projeto adotar `expo-secure-store`. Se o projeto usa
 | --- | --- |
 | Componentes, hooks, tipagem e acesso à API em React com TypeScript | [react-typescript](../react-typescript/SKILL.md) |
 | Formulários com React Hook Form e validação com Zod | [react-hook-form-zod](../react-hook-form-zod/SKILL.md) |
-| Estado remoto, cache e atualização de consultas | `tanstack-query` |
-| Estilos com Tailwind CSS | `tailwind-css` |
-| Configuração de autenticação com provedor de identidade | `spring-security-keycloak` |
-| Estratégia geral de testes | `testing` |
+| Estado remoto, cache e atualização de consultas | [tanstack-query](../tanstack-query/SKILL.md) |
+| Estilos com Tailwind CSS | [tailwind-css](../tailwind-css/SKILL.md) |
+| Configuração de autenticação com provedor de identidade | [spring-security-keycloak](../../backend/spring-security-keycloak/SKILL.md) |
+| Estratégia geral de testes | [testing](../../engineering/testing/SKILL.md) |
 
 Consulte o [catálogo de Skills](../../README.md) para verificar quais dessas Skills têm conteúdo elaborado. Enquanto uma Skill especializada estiver pendente, siga as convenções do projeto e a documentação oficial da biblioteca utilizada.
 

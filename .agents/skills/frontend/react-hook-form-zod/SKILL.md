@@ -150,7 +150,7 @@ Padrão recomendado:
 - Após o envio bem-sucedido, siga o comportamento do projeto, como navegação, mensagem de sucesso ou atualização dos dados exibidos.
 - Não registre no console nem em serviços de monitoramento valores sensíveis digitados no formulário, como senhas.
 
-O envio de alterações que atualizam dados exibidos por consultas pode exigir atualização do estado remoto. Esse comportamento pertence à Skill de TanStack Query. Consulte o [catálogo de Skills](../../README.md) para verificar se o conteúdo dela está elaborado.
+O envio de alterações que atualizam dados exibidos por consultas pode exigir atualização do estado remoto. Esse comportamento pertence à Skill [TanStack Query](../tanstack-query/SKILL.md).
 
 ## Diretrizes
 
@@ -252,10 +252,10 @@ Use essa forma somente quando o contrato de erros da API fornecer `fieldName` e 
 | --- | --- |
 | Componentes, hooks e tipagem em React com TypeScript | [react-typescript](../react-typescript/SKILL.md) |
 | Aplicações mobile com React Native e Expo | [react-native-expo](../react-native-expo/SKILL.md) |
-| Atualização do estado remoto após o envio | `tanstack-query` |
-| Estilos dos campos e mensagens com Tailwind CSS | `tailwind-css` |
+| Atualização do estado remoto após o envio | [tanstack-query](../tanstack-query/SKILL.md) |
+| Estilos dos campos e mensagens com Tailwind CSS | [tailwind-css](../tailwind-css/SKILL.md) |
 | Validação e contrato de erros no backend Java | [java-springboot](../../backend/java-springboot/SKILL.md) |
-| Estratégia geral de testes | `testing` |
+| Estratégia geral de testes | [testing](../../engineering/testing/SKILL.md) |
 
 Consulte o [catálogo de Skills](../../README.md) para verificar quais dessas Skills têm conteúdo elaborado.
 

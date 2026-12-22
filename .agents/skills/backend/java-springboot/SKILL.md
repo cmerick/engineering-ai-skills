@@ -160,7 +160,7 @@ Use o mecanismo de validação já adotado pelo recurso ou pelo módulo. As alte
 
 Preserve o corpo de erro que o frontend interpreta, incluindo erros por campo quando esse formato existir.
 
-A configuração de identidade e os detalhes de Keycloak pertencem ao escopo da futura Skill `spring-security-keycloak`. Nesta Skill, a orientação de segurança cobre o que a implementação de um endpoint precisa verificar: autenticação exigida, autoridade da operação e vínculo com o recurso.
+A configuração de identidade e os detalhes de Keycloak pertencem ao escopo da Skill [spring-security-keycloak](../spring-security-keycloak/SKILL.md). Nesta Skill, a orientação de segurança cobre o que a implementação de um endpoint precisa verificar: autenticação exigida, autoridade da operação e vínculo com o recurso.
 
 Detalhes: [validação, exceções e segurança](references/validacao-excecoes-e-seguranca.md).
 
@@ -198,7 +198,7 @@ Detalhes: [testes](references/testes.md).
 
 ## Limites com outras Skills
 
-O roadmap prevê Skills próprias para segurança com Keycloak, desenho de APIs REST, PostgreSQL, Liquibase, modelagem e desempenho de banco, arquitetura e testes. Esta Skill reúne o necessário para implementar uma funcionalidade Spring Boot. Os detalhes especializados dessas áreas ficam reservados às Skills correspondentes quando elas forem criadas, para evitar duplicação.
+O roadmap prevê Skills próprias para segurança com Keycloak, desenho de APIs REST, PostgreSQL, Liquibase, modelagem e desempenho de banco, arquitetura e testes. A segurança com Keycloak está na Skill [spring-security-keycloak](../spring-security-keycloak/SKILL.md), o desenho de contratos está na Skill [rest-api-design](../rest-api-design/SKILL.md), os detalhes de PostgreSQL estão na Skill [postgresql](../../database/postgresql/SKILL.md), as migrations com Liquibase estão na Skill [liquibase](../../database/liquibase/SKILL.md), a modelagem de dados está na Skill [database-modeling](../../database/database-modeling/SKILL.md), e o desempenho de banco está na Skill [database-performance](../../database/database-performance/SKILL.md). Esta Skill reúne o necessário para implementar uma funcionalidade Spring Boot. Os detalhes especializados dessas áreas ficam reservados às Skills correspondentes quando elas forem criadas, para evitar duplicação.
 
 ## Referências
 

@@ -4,7 +4,7 @@ Referência da Skill [java-springboot](../SKILL.md).
 
 As convenções listadas como observadas descrevem alternativas de implementação. Siga a convenção do módulo alterado.
 
-Os detalhes de modelagem, PostgreSQL, Liquibase e desempenho de banco pertencem às Skills de banco previstas no roadmap. Esta referência registra as convenções de persistência necessárias à implementação em Spring Boot.
+Os detalhes de PostgreSQL estão na Skill [postgresql](../../../database/postgresql/SKILL.md). Os detalhes de migrations com Liquibase estão na Skill [liquibase](../../../database/liquibase/SKILL.md). Os detalhes de modelagem estão na Skill [database-modeling](../../../database/database-modeling/SKILL.md). Os detalhes de desempenho de banco estão na Skill [database-performance](../../../database/database-performance/SKILL.md). Esta referência registra as convenções de persistência necessárias à implementação em Spring Boot.
 
 ## 1. Tecnologias observadas
 
